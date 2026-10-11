@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "backend-playbook"
+version = "0.1.0"
+description = "A production-oriented Python repository for learning professional backend software engineering."
+readme = "README.md"
+requires-python = ">=3.14"
+license = { file = "LICENSE" }
+
+authors = [
+    { name = "Nilax Modi" }
+]
+
+dependencies = [
+    "rich>=15.0.0",
+]
